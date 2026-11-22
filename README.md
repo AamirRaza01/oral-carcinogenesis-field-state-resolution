@@ -82,8 +82,8 @@ The primary compendium is assembled from the following publicly available Gene E
 ### Execution
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YourUsername/OSCC-Field-State-Transcriptomics.git
-   cd OSCC-Field-State-Transcriptomics
+   git clone https://github.com/AamirRaza01/oral-carcinogenesis-field-state-resolution
+   cd oral-carcinogenesis-field-state-resolution
    ```
 2. Define the local working directory environment variable so scripts can route paths automatically:
    ```bash
@@ -104,7 +104,7 @@ The primary compendium is assembled from the following publicly available Gene E
 
 If you use this code in your research, please cite:
 ```bibtex
-@inproceedings{raza2027field,
+@inproceedings{
   title={A Three-Gene Panel Resolves the Field State in the Oral Carcinogenesis Trajectory},
   author={Raza, Md Aamir and Redkar, Amay Sanjay and Ramakrishnan, Vibin},
   booktitle={IEEE Conference on Medical Engineering and Sciences (CMES)},
