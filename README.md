@@ -8,11 +8,6 @@
 > *A Three-Gene Panel Resolves the Field State in the Oral Carcinogenesis Trajectory*  
 > Md Aamir Raza, Amay Sanjay Redkar, Vibin Ramakrishnan
 
-<div align="center">
-  <!-- Place your flowchart schematic image here. Name the file pipeline_schematic.png and keep it in the root folder -->
-  <!-- <img src="pipeline_schematic.png" alt="Computational Pipeline Schematic" width="850"> -->
-</div>
-
 ---
 
 ## 🔬 Scientific Overview
@@ -24,6 +19,10 @@
 **The Impact:** We identified a robust 3-gene diagnostic panel (***ENAH, MAGI1, MMP1***) that successfully separates donor mucosa, field mucosa, and carcinoma. Our pipeline demonstrates that field mucosa carries a muted version of the carcinoma signature and proves that unsupervised batch correction (ComBat) actively erases this intermediate biological state.
 
 ---
+
+<div align="center">
+  <img src="pipeline_schematic_1.png" alt="Computational Pipeline Schematic" width="950">
+</div>
 
 ## 🚀 Core Machine Learning & Bioinformatics Pipeline
 
